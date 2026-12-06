@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Serenity Spa</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="inner.css">
+  <link rel="stylesheet" href="about.css">
+  <!-- NEW: the shared spa background (must come last so it can change the colors above) -->
+  <link rel="stylesheet" href="spa-bg.css">
+</head>
+
+<!-- NEW: class="has-bg" turns on the background and the white text -->
+<body class="has-bg">
+  <!-- NEW: the video. It starts hidden, and spa-bg.css turns it on.
+       It must be muted and playsinline or phones will not autoplay it.
+       poster is the still photo shown while the video loads. -->
+  <video hidden class="bg-video" autoplay muted loop playsinline preload="auto" poster="spa-poster.jpg" aria-hidden="true">
+    <source src="spa.mp4" type="video/mp4">
+  </video>
+  <!-- NEW: the dark layer between the video and the text, so the words are easy to read -->
+  <div class="bg-overlay" hidden></div>
+
+  <!-- Header (Book Now button removed) -->
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#2b3a2f" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3c2 3 2.600 6 0 10-2.600-4-2-7 0-10Z"/>
+        <path d="M12 13c-.5-3-3-5-6.500-5 .2 3.500 2.500 5.500 6.500 5ZM12 13c.5-3 3-5 6.500-5-.2 3.500-2.500 5.500-6.500 5Z"/>
+        <path d="M12 13c-2 .2-5 .2-8-2 .6 4 4 6.500 8 6 4 .5 7.400-2 8-6-3 2.200-6 2.200-8 2Z"/>
+      </svg>
+      Serenity Spa
+    </a>
+    <nav class="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Content -->
+  <main class="wrap split">
+    <div>
+      <h1>A quiet place to slow down</h1>
+      <p>
+        Serenity Spa is a small wellness studio built around unhurried treatments.
+        Every room is softly lit, every product is organic, and every session is
+        planned around how you feel that day.
+      </p>
+      <p>
+        Our therapists train for years before they join the team, and they take
+        the time to listen before the treatment begins.
+      </p>
+    </div>
+
+    <div class="stats">
+      <div><b>12 years</b><span>of spa experience</span></div>
+      <div><b>18</b><span>certified therapists</span></div>
+      <div><b>2,400+</b><span>guest reviews</span></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span>© 2026 Serenity Spa</span>
+    <span>123 Lotus Lane, Davao City</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
